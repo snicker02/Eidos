@@ -2,7 +2,7 @@
 // stacks.
 
 import { PARAMS, defaults } from './params.js';
-import { CUSTOM_GRADIENT, GRADIENTS } from '../core/engine/gradients.js';
+import { RANDOM_GRADIENTS } from '../core/engine/gradients.js';
 import { r, ri, pick } from '../core/engine/presets.js';
 import { T, STACKS, sid, stackValues, SYMMETRY_GROUPS, ESTIMATE_TYPES, SMOOTH_TYPES } from './kifs.js';
 
@@ -235,7 +235,7 @@ export function rebirthCandidate() {
     stepFactor: steps.some(x => ESTIMATE_TYPES.includes(x.t)) ? 0.8 : 1,
     colorShift: Math.random(),
     colorSource: pick([0, 0, 1, 2, 3]),
-    palette: (i => (i >= CUSTOM_GRADIENT ? i + 1 : i))(ri(GRADIENTS.length - 1)), // any built-in (not Custom)
+    palette: RANDOM_GRADIENTS[ri(RANDOM_GRADIENTS.length)], // any built-in that needs no extra data (not Custom / Imported / Iris)
     rotX: r(-Math.PI, Math.PI), rotY: r(-0.7, 0.3),
     rollX: 0, rollY: 0, rollZ: 0,
     targetX: 0, targetY: 0, targetZ: 0,
