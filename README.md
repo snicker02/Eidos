@@ -1,4 +1,4 @@
-# Eidos v1.5.0
+# Eidos v1.6.0
 
 **Eidos** (εἶδος, Greek for "form", the *eidos* in kaleidoscope) is a progressive WebGL1 raymarcher for **Kaleidoscopic IFS** (KIFS) fractals. You build each iteration from a stack of fold steps (abs, plane swaps, Sierpinski, octahedral and icosahedral mirror sets, custom planes, the Menger z-trick, rotations, edge and box folds, dihedral folds, rotation-only (chiral) folds, sphere inversion, and Knighty's pseudo-Kleinian step), and Eidos compiles that stack into a straight-line shader. Mirror folds and rotations keep the distance estimate **exact**, so Step Factor 1.0 never overshoots. Inversions, chiral folds and the Kleinian step trade that for their own looks and are tracked as estimates.
 
@@ -437,6 +437,14 @@ Multi-stop gradients are blended in OKLab, so transitions keep even brightness i
 - **Reverse**, **Gradient Hue** (a rotation around the grey axis, so brightness holds) and **Gradient Saturation**.
 - **Custom**: five colour stops, looping.
 
+**Iris library** (v1.6.0, from the Organon engine): **Iris Library…** opens the shared gradient picker from
+[Iris](https://snicker02.github.io/Iris/). It lists the gradients you saved in Iris plus Iris's built-ins and its
+6,000+ community gradients (Lea Wiggins, RK, Jane's Jux, C-91, Tatasz, Visions of Chaos and more). **🎲 Random**
+picks one at random from the whole library. Choosing *Iris library* in the Gradient menu with nothing picked opens
+the picker too. The picked gradient's 256 colours are stored in the scene, so projects, presets, links and keyframes
+keep rendering the same offline, or after the gradient is edited or deleted in Iris. Iris gradients don't loop, so
+*Auto* wrap mirrors them; set **Wrap** to *Repeat* for the plain first → last sweep.
+
 The strip under the dropdown shows the actual gradient after every modifier; click it to step to the next one. Offset, Repeat, Hue, Saturation and the custom stops all animate in the sequencer.
 
 ## Environment
@@ -544,6 +552,12 @@ The 1.5.0 features and presets come from the [Fragmentarium examples](https://gi
 - **Inigo Quilez**: the polynomial smooth minimum, the box-frame distance and the carved-cross Menger.
 
 ## Changelog
+
+**1.6.0** — Organon 1.2.0. **Iris Library…** and **🎲 Random** under Gradient pick from the shared Iris gradient library
+(your saved gradients plus 6,000+ community gradients); the pick is stored in the scene. Rebirth and other random scenes
+now pick only gradients that need no extra data, so they never land on the empty *Imported (Mandelbulber)* or *Iris*
+gradient. The engine update also brings Organon 1.1.0's Mandelbulber-import fix for rotations at gimbal lock
+(β = ±90°). Existing presets, links and projects render the same.
 
 **1.5.0** — Five additions from the FragM / Fragmentarium examples:
 - **Shapes at every level**: Union, Smooth Union, Carve or Intersect a second shape at every iteration, with its own size, position, level range and per-level colour. Exact.
