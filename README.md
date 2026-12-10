@@ -553,6 +553,8 @@ The 1.5.0 features and presets come from the [Fragmentarium examples](https://gi
 
 ## Changelog
 
+**2.0.1** — Fix: the viewer was black on desktop (Organon 1.7.1: the stage collapsed to 0 px inside the kit's view). The key-hint strip no longer sits under the palettes.
+
 **2.0.0** — Desktop runs on snicker-kit, the shared snicker02 control system (Organon 1.7.0): every panel group is a floating palette beside the viewer, with compact fields, starred settings and search, and a standard top bar (Theme, Open project, Export at any size through the tiled multi-sample renderer, Undo / Redo, Random = Rebirth, Reset, Record Video, Shelf, Fullscreen, Help). Phones use the kit's docked view with tabs.
 
 **1.6.0** — Organon 1.2.0. **Iris Library…** and **🎲 Random** under Gradient pick from the shared Iris gradient library
