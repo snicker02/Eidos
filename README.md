@@ -553,6 +553,8 @@ The 1.5.0 features and presets come from the [Fragmentarium examples](https://gi
 
 ## Changelog
 
+**2.0.0** — Desktop runs on snicker-kit, the shared snicker02 control system (Organon 1.7.0): every panel group is a floating palette beside the viewer, with compact fields, starred settings and search, and a standard top bar (Theme, Open project, Export at any size through the tiled multi-sample renderer, Undo / Redo, Random = Rebirth, Reset, Record Video, Shelf, Fullscreen, Help). Phones use the kit's docked view with tabs.
+
 **1.6.0** — Organon 1.2.0. **Iris Library…** and **🎲 Random** under Gradient pick from the shared Iris gradient library
 (your saved gradients plus 6,000+ community gradients); the pick is stored in the scene. Rebirth and other random scenes
 now pick only gradients that need no extra data, so they never land on the empty *Imported (Mandelbulber)* or *Iris*

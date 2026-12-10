@@ -11,7 +11,7 @@ import { BIOMES, PRESET_GROUPS, symmetryValues, rebirthCandidate, REBIRTH_TARGET
 import { importFract } from './mbimport.js';
 import { setupUI } from './ui.js';
 
-export const VERSION = '1.6.0';
+export const VERSION = '2.0.0';
 
 const formula = {
   id: 'eidos',
