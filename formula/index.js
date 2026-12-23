@@ -11,7 +11,7 @@ import { BIOMES, PRESET_GROUPS, symmetryValues, rebirthCandidate, REBIRTH_TARGET
 import { importFract } from './mbimport.js';
 import { setupUI } from './ui.js';
 
-export const VERSION = '2.0.2';
+export const VERSION = '2.1.0';
 
 const formula = {
   id: 'eidos',
@@ -32,6 +32,7 @@ const formula = {
   // Presets (presets.js). First visit opens on the Sierpinski preset (the
   // defaults are the same formula; the preset adds its lighting).
   presets: BIOMES,
+  thumbs: 'thumbs/',   // their pictures: python3 core/tools/thumbs.py . after adding one
   presetGroups: PRESET_GROUPS.map(([label, g]) => [label, k => BIOMES[k].group === g]),
   firstPreset: 'sierpinski',
   rebirth: { candidate: rebirthCandidate, target: REBIRTH_TARGET },

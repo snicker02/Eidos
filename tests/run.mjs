@@ -1338,5 +1338,12 @@ section('zip');
   ok(buf.length > 1000, 'zip written to /tmp/surf-test.zip (verified by python zipfile in CI step)');
 }
 
+section('preset pictures');
+{
+  const fs = await import('node:fs'), { F } = await import('../core/engine/formula.js');
+  const none = Object.keys(F.presets).filter(k => !fs.existsSync(new URL(`../thumbs/${k}.jpg`, import.meta.url)));
+  ok(!none.length, `every preset has a picture (missing: ${none.join(', ') || 'none'})`);
+}
+
 console.log(`\n${pass} passed, ${fail} failed`);
 process.exit(fail ? 1 : 0);

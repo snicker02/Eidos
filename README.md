@@ -1,4 +1,4 @@
-# Eidos v1.6.0
+# Eidos v2.1.0
 
 **Eidos** (εἶδος, Greek for "form", the *eidos* in kaleidoscope) is a progressive WebGL1 raymarcher for **Kaleidoscopic IFS** (KIFS) fractals. You build each iteration from a stack of fold steps (abs, plane swaps, Sierpinski, octahedral and icosahedral mirror sets, custom planes, the Menger z-trick, rotations, edge and box folds, dihedral folds, rotation-only (chiral) folds, sphere inversion, and Knighty's pseudo-Kleinian step), and Eidos compiles that stack into a straight-line shader. Mirror folds and rotations keep the distance estimate **exact**, so Step Factor 1.0 never overshoots. Inversions, chiral folds and the Kleinian step trade that for their own looks and are tracked as estimates.
 
@@ -18,6 +18,8 @@ python3 -m http.server 8000
 If you already cloned without `--recurse-submodules`, run `git submodule update --init`. To move Eidos to a newer engine, run `git submodule update --remote core` on a branch, test, and commit the bump.
 
 ## Layout
+
+**Simple**, **My setup** and **Full** are at the top. It opens in Simple: presets as pictures, *More like this* (pick from eight variations), *Evolve*, *Surprise me*, undo and a one-press Save. My setup shows only the settings you tick, and Full has everything as before.
 
 | Left dock — **Formula** | Centre | Right dock — **Scene & Output** |
 |---|---|---|
@@ -552,6 +554,8 @@ The 1.5.0 features and presets come from the [Fragmentarium examples](https://gi
 - **Inigo Quilez**: the polynomial smooth minimum, the box-frame distance and the carved-cross Menger.
 
 ## Changelog
+
+- **2.1.0** — Eidos now opens in **Simple**: pick a preset by its picture, then use *More like this*, *Evolve* or *Surprise me* to grow it. **My setup** shows only the settings you tick, and **Full** has everything as before. Evolve no longer drifts out of view.
 
 **2.0.2** — Fix: the preset list showed white names on a white menu (Organon 1.7.2).
 
