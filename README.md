@@ -1,4 +1,4 @@
-# Eidos v2.1.0
+# Eidos v2.2.0
 
 **Eidos** (εἶδος, Greek for "form", the *eidos* in kaleidoscope) is a progressive WebGL1 raymarcher for **Kaleidoscopic IFS** (KIFS) fractals. You build each iteration from a stack of fold steps (abs, plane swaps, Sierpinski, octahedral and icosahedral mirror sets, custom planes, the Menger z-trick, rotations, edge and box folds, dihedral folds, rotation-only (chiral) folds, sphere inversion, and Knighty's pseudo-Kleinian step), and Eidos compiles that stack into a straight-line shader. Mirror folds and rotations keep the distance estimate **exact**, so Step Factor 1.0 never overshoots. Inversions, chiral folds and the Kleinian step trade that for their own looks and are tracked as estimates.
 
@@ -16,6 +16,15 @@ python3 -m http.server 8000
 ```
 
 If you already cloned without `--recurse-submodules`, run `git submodule update --init`. To move Eidos to a newer engine, run `git submodule update --remote core` on a branch, test, and commit the bump.
+
+## Photo
+
+Press **Photo** under the picture. It moves in on part of the fractal, lights it from the side, focuses, sets the exposure and puts a soft backdrop behind it in colors that suit the gradient. The picture clears up while you hold still; the heaviest formulas take longest.
+
+- **Double-click** (double-tap on a phone) what should be sharp. The focus stays on it as you turn.
+- Photo stays on when you pick another preset, Evolve or press Surprise me. Press it again to put your earlier view and look back.
+- **Full → Render Mode → Photo Look** has the settings: light through thin parts and how deep it reaches, fine surface grain, wet sheen, background lights and colors, and film grain. Lens blur is *Color & Lens → Depth Focus*, and brightness is *Exposure*.
+- Photo turns off materials, the ground, the environment image, Deep Zoom and Lights 2 and 3. With materials or a ground turned back on, light no longer passes through thin parts and the surface grain and sheen are skipped.
 
 ## Layout
 
@@ -555,6 +564,7 @@ The 1.5.0 features and presets come from the [Fragmentarium examples](https://gi
 
 ## Changelog
 
+- **2.2.0** — New **Photo** button: turns any fractal into a close-up photograph, with real lens blur, light glowing through thin parts and soft lights in the background. Press it again to go back to the normal view. Also new: press **Lights** in the top bar to drag the lights in the view.
 - **2.1.0** — Eidos now opens in **Simple**: pick a preset by its picture, then use *More like this*, *Evolve* or *Surprise me* to grow it. **My setup** shows only the settings you tick, and **Full** has everything as before. Evolve no longer drifts out of view.
 
 **2.0.2** — Fix: the preset list showed white names on a white menu (Organon 1.7.2).
