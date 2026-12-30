@@ -1,4 +1,4 @@
-# Eidos v2.2.0
+# Eidos v2.2.1
 
 **Eidos** (εἶδος, Greek for "form", the *eidos* in kaleidoscope) is a progressive WebGL1 raymarcher for **Kaleidoscopic IFS** (KIFS) fractals. You build each iteration from a stack of fold steps (abs, plane swaps, Sierpinski, octahedral and icosahedral mirror sets, custom planes, the Menger z-trick, rotations, edge and box folds, dihedral folds, rotation-only (chiral) folds, sphere inversion, and Knighty's pseudo-Kleinian step), and Eidos compiles that stack into a straight-line shader. Mirror folds and rotations keep the distance estimate **exact**, so Step Factor 1.0 never overshoots. Inversions, chiral folds and the Kleinian step trade that for their own looks and are tracked as estimates.
 
@@ -552,6 +552,8 @@ python3 -m http.server 8000 & node tests/browser.mjs
 
 ## Credits
 
+- **Krzysztof Marczak** and contributors for [Mandelbulber](https://github.com/buddhi1980/mandelbulber2). Eidos's Menger and Sierpinski folds, the Mandelbulber inversion and the `.fract` import follow Mandelbulber's formulas; the maths is re-implemented, not the GPL code.
+
 The 1.5.0 features and presets come from the [Fragmentarium examples](https://github.com/3Dickulus/Fragmentarium_Examples_Folder) that ship with [FragM](https://github.com/3Dickulus/FragM). Eidos re-implements the maths; no shader code was copied. Thanks to their authors:
 
 - **Knighty**: *Fold and Cut Polyhedra* (the polyhedron shapes), *Icosahedral_polyhedra_iterated* (polyhedra at every level), *Koch01* (the Koch Surface preset), and the pseudo-Kleinian DE (since 1.2.0).
@@ -564,6 +566,7 @@ The 1.5.0 features and presets come from the [Fragmentarium examples](https://gi
 
 ## Changelog
 
+- **2.2.1** — Credits now also name **Krzysztof Marczak**, the author of [Mandelbulber](https://github.com/buddhi1980/mandelbulber2), in the app and in this README.
 - **2.2.0** — New **Photo** button: turns any fractal into a close-up photograph, with real lens blur, light glowing through thin parts and soft lights in the background. Press it again to go back to the normal view. Also new: press **Lights** in the top bar to drag the lights in the view.
 - **2.1.0** — Eidos now opens in **Simple**: pick a preset by its picture, then use *More like this*, *Evolve* or *Surprise me* to grow it. **My setup** shows only the settings you tick, and **Full** has everything as before. Evolve no longer drifts out of view.
 
